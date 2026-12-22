@@ -86,6 +86,7 @@ def _cors_origins():
     # Anchored so look-alike hosts (e.g. x.emergent.host.evil.com) never match.
     origins.add(r"^https://[a-z0-9-]+\.preview\.emergentagent\.com$")
     origins.add(r"^https://[a-z0-9-]+\.emergent\.host$")
+    origins.add(r"^https://[a-z0-9-]+\.vercel\.app$")
     return sorted(origins)
 
 
